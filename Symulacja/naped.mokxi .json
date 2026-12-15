@@ -1,0 +1,2143 @@
+{
+  "version": 1,
+  "name": "Untitled project",
+  "parts": [
+    {
+      "id": "esp32s31",
+      "type": "esp32s3",
+      "props": {
+        "wifiRssi": -52,
+        "wifiSsid": "Mokxi-Lab",
+        "wifiPassword": "breadboard",
+        "wifiMac": "",
+        "revision": "1.0"
+      },
+      "x": 1720,
+      "y": -40,
+      "rot": 0,
+      "label": "Kontroler kabinowy"
+    },
+    {
+      "id": "esp32s32",
+      "type": "esp32s3",
+      "props": {
+        "wifiRssi": -52,
+        "wifiSsid": "Mokxi-Lab",
+        "wifiPassword": "breadboard",
+        "wifiMac": "",
+        "revision": "1.0"
+      },
+      "x": 240,
+      "y": -40,
+      "rot": 0,
+      "label": "Kontroler czujników"
+    },
+    {
+      "id": "esp32s33",
+      "type": "esp32s3",
+      "props": {
+        "wifiRssi": -52,
+        "wifiSsid": "Mokxi-Lab",
+        "wifiPassword": "breadboard",
+        "wifiMac": "",
+        "revision": "1.0"
+      },
+      "x": 3260,
+      "y": -40,
+      "rot": 0,
+      "label": "Jednostka sterowania"
+    },
+    {
+      "id": "mcp25151",
+      "type": "mcp2515",
+      "props": {
+        "crystal": "8 MHz",
+        "termination": false
+      },
+      "x": 1700,
+      "y": -440,
+      "rot": 0
+    },
+    {
+      "id": "mcp25152",
+      "type": "mcp2515",
+      "props": {
+        "crystal": "8 MHz",
+        "termination": true
+      },
+      "x": 220,
+      "y": -440,
+      "rot": 0
+    },
+    {
+      "id": "mcp25153",
+      "type": "mcp2515",
+      "props": {
+        "crystal": "8 MHz",
+        "termination": true
+      },
+      "x": 3240,
+      "y": -440,
+      "rot": 0
+    },
+    {
+      "id": "btn1",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 2060,
+      "y": 200,
+      "rot": 90
+    },
+    {
+      "id": "btn2",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 2300,
+      "y": 200,
+      "rot": 90
+    },
+    {
+      "id": "btn3",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1940,
+      "y": 200,
+      "rot": 90
+    },
+    {
+      "id": "btn4",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 2180,
+      "y": 200,
+      "rot": 90
+    },
+    {
+      "id": "estop1",
+      "type": "estop",
+      "props": {},
+      "x": 1980,
+      "y": -20,
+      "rot": 180
+    },
+    {
+      "id": "btn5",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 1540,
+      "y": 280,
+      "rot": 90
+    },
+    {
+      "id": "r1",
+      "type": "resistor",
+      "props": {
+        "value": 4700,
+        "power": "1/4 W"
+      },
+      "x": 80,
+      "y": -20,
+      "rot": 0
+    },
+    {
+      "id": "lj12a31",
+      "type": "lj12a3",
+      "props": {
+        "target": 10
+      },
+      "x": -340,
+      "y": 100,
+      "rot": 0
+    },
+    {
+      "id": "lj12a32",
+      "type": "lj12a3",
+      "props": {
+        "target": 10
+      },
+      "x": -480,
+      "y": 100,
+      "rot": 0
+    },
+    {
+      "id": "lj12a33",
+      "type": "lj12a3",
+      "props": {
+        "target": 10
+      },
+      "x": -200,
+      "y": 100,
+      "rot": 0
+    },
+    {
+      "id": "lj12a34",
+      "type": "lj12a3",
+      "props": {
+        "target": 10
+      },
+      "x": -60,
+      "y": 100,
+      "rot": 0
+    },
+    {
+      "id": "vcc1",
+      "type": "vcc",
+      "props": {
+        "voltage": 24
+      },
+      "x": -540,
+      "y": 200,
+      "rot": 0
+    },
+    {
+      "id": "e3f2beam1",
+      "type": "e3f2beam",
+      "props": {},
+      "x": 520,
+      "y": 200,
+      "rot": 0
+    },
+    {
+      "id": "e3f2beam2",
+      "type": "e3f2beam",
+      "props": {},
+      "x": 520,
+      "y": 360,
+      "rot": 0
+    },
+    {
+      "id": "vcc2",
+      "type": "vcc",
+      "props": {
+        "voltage": 24
+      },
+      "x": 480,
+      "y": 260,
+      "rot": 0
+    },
+    {
+      "id": "hx7111",
+      "type": "hx711",
+      "props": {
+        "capacity": 5,
+        "sensitivity": 1,
+        "zero": 0.02,
+        "noise": 50,
+        "rate": "10",
+        "load": 0
+      },
+      "x": -220,
+      "y": -220,
+      "rot": 0
+    },
+    {
+      "id": "hx7112",
+      "type": "hx711",
+      "props": {
+        "capacity": 5,
+        "sensitivity": 1,
+        "zero": 0.02,
+        "noise": 50,
+        "rate": "10",
+        "load": 0
+      },
+      "x": -500,
+      "y": -220,
+      "rot": 0
+    },
+    {
+      "id": "mg996r1",
+      "type": "mg996r",
+      "props": {
+        "min_pulse": 544,
+        "max_pulse": 2400,
+        "range": 180
+      },
+      "x": 2360,
+      "y": 400,
+      "rot": 0
+    },
+    {
+      "id": "mg996r2",
+      "type": "mg996r",
+      "props": {
+        "min_pulse": 544,
+        "max_pulse": 2400,
+        "range": 180
+      },
+      "x": 2560,
+      "y": 400,
+      "rot": 0
+    },
+    {
+      "id": "solenoid1",
+      "type": "solenoid",
+      "props": {
+        "model": "custom",
+        "voltage": 24,
+        "resistance": 40,
+        "inductance": 30,
+        "pull": 0.75,
+        "release": 0.15,
+        "pull_ms": 15,
+        "release_ms": 10
+      },
+      "x": 2580,
+      "y": 120,
+      "rot": 0
+    },
+    {
+      "id": "solenoid2",
+      "type": "solenoid",
+      "props": {
+        "model": "custom",
+        "voltage": 24,
+        "resistance": 40,
+        "inductance": 30,
+        "pull": 0.75,
+        "release": 0.15,
+        "pull_ms": 15,
+        "release_ms": 10
+      },
+      "x": 2580,
+      "y": 0,
+      "rot": 0
+    },
+    {
+      "id": "mosfet1",
+      "type": "mosfet",
+      "props": {
+        "model": "AO3400A",
+        "legs": "package",
+        "vto": 0,
+        "beta": 0,
+        "lambda": 0
+      },
+      "x": 2440,
+      "y": 120,
+      "rot": 0
+    },
+    {
+      "id": "mosfet2",
+      "type": "mosfet",
+      "props": {
+        "model": "AO3400A",
+        "legs": "package",
+        "vto": 0,
+        "beta": 0,
+        "lambda": 0
+      },
+      "x": 2440,
+      "y": 0,
+      "rot": 0
+    },
+    {
+      "id": "vcc3",
+      "type": "vcc",
+      "props": {
+        "voltage": 24
+      },
+      "x": 2660,
+      "y": -60,
+      "rot": 0
+    },
+    {
+      "id": "diode1",
+      "type": "diode",
+      "props": {
+        "model": "1N4148",
+        "forward": 0
+      },
+      "x": 2580,
+      "y": 80,
+      "rot": 0
+    },
+    {
+      "id": "diode2",
+      "type": "diode",
+      "props": {
+        "model": "1N4148",
+        "forward": 0
+      },
+      "x": 2580,
+      "y": 200,
+      "rot": 0
+    },
+    {
+      "id": "saa10641",
+      "type": "saa1064",
+      "props": {},
+      "x": 1380,
+      "y": -160,
+      "rot": 0
+    },
+    {
+      "id": "gm28041",
+      "type": "gm2804",
+      "props": {
+        "pole_pairs": 7,
+        "resistance": 5.6,
+        "kv": 220,
+        "inertia": 30
+      },
+      "x": 3940,
+      "y": 140,
+      "rot": 0
+    },
+    {
+      "id": "drv83131",
+      "type": "drv8313",
+      "props": {},
+      "x": 3660,
+      "y": 80,
+      "rot": 0
+    },
+    {
+      "id": "vcc4",
+      "type": "vcc",
+      "props": {
+        "voltage": 12
+      },
+      "x": 3840,
+      "y": 20,
+      "rot": 0
+    },
+    {
+      "id": "gnd1",
+      "type": "gnd",
+      "props": {},
+      "x": 3840,
+      "y": 240,
+      "rot": 0
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": "mcp25152:CANL",
+      "to": "mcp25151:CANL",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 360,
+          "y": -480
+        },
+        {
+          "x": 1840,
+          "y": -480
+        }
+      ],
+      "gauge": 20
+    },
+    {
+      "id": "w2",
+      "from": "mcp25151:CANL",
+      "to": "mcp25153:CANL",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 1840,
+          "y": -480
+        },
+        {
+          "x": 3380,
+          "y": -480
+        }
+      ],
+      "gauge": 20
+    },
+    {
+      "id": "w3",
+      "from": "mcp25152:CANH",
+      "to": "mcp25151:CANH",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 340,
+          "y": -440
+        },
+        {
+          "x": 1820,
+          "y": -440
+        }
+      ],
+      "gauge": 20
+    },
+    {
+      "id": "w4",
+      "from": "mcp25151:CANH",
+      "to": "mcp25153:CANH",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 1820,
+          "y": -440
+        },
+        {
+          "x": 3360,
+          "y": -440
+        }
+      ],
+      "gauge": 20
+    },
+    {
+      "id": "w5",
+      "from": "mcp25152:GND",
+      "to": "mcp25151:GND",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 300,
+          "y": -500
+        },
+        {
+          "x": 1780,
+          "y": -500
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "from": "mcp25151:GND",
+      "to": "mcp25153:GND",
+      "color": "#7a8290",
+      "bends": [
+        {
+          "x": 1780,
+          "y": -500
+        },
+        {
+          "x": 3320,
+          "y": -500
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "from": "esp32s32:5V",
+      "to": "mcp25152:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 160,
+          "y": 400
+        },
+        {
+          "x": 160,
+          "y": -240
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "from": "esp32s31:5V",
+      "to": "mcp25151:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1680,
+          "y": 400
+        },
+        {
+          "x": 1680,
+          "y": -240
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "from": "esp32s33:5V",
+      "to": "mcp25153:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3220,
+          "y": 400
+        },
+        {
+          "x": 3220,
+          "y": -240
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "from": "mcp25152:GND",
+      "to": "esp32s32:Gb",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 300,
+          "y": -180
+        },
+        {
+          "x": 440,
+          "y": -180
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "from": "esp32s31:Gb",
+      "to": "mcp25151:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1920,
+          "y": -180
+        },
+        {
+          "x": 1780,
+          "y": -180
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "from": "esp32s33:Gb",
+      "to": "mcp25153:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 3460,
+          "y": -180
+        },
+        {
+          "x": 3320,
+          "y": -180
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "from": "mcp25152:CS",
+      "to": "esp32s32:15",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 320,
+          "y": -220
+        },
+        {
+          "x": 240,
+          "y": -220
+        },
+        {
+          "x": 240,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "from": "mcp25152:SCK",
+      "to": "esp32s32:18",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 380,
+          "y": -140
+        },
+        {
+          "x": 200,
+          "y": -140
+        },
+        {
+          "x": 200,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "from": "mcp25152:SO",
+      "to": "esp32s32:16",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 340,
+          "y": -80
+        },
+        {
+          "x": 220,
+          "y": -80
+        },
+        {
+          "x": 220,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "from": "esp32s32:17",
+      "to": "mcp25152:SI",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 180,
+          "y": 180
+        },
+        {
+          "x": 180,
+          "y": -100
+        },
+        {
+          "x": 360,
+          "y": -100
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "from": "mcp25151:CS",
+      "to": "esp32s31:15",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 1800,
+          "y": -140
+        },
+        {
+          "x": 1720,
+          "y": -140
+        },
+        {
+          "x": 1720,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "from": "mcp25151:SO",
+      "to": "esp32s31:16",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 1820,
+          "y": -100
+        },
+        {
+          "x": 1700,
+          "y": -100
+        },
+        {
+          "x": 1700,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "from": "mcp25151:SI",
+      "to": "esp32s31:17",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 1840,
+          "y": -60
+        },
+        {
+          "x": 1660,
+          "y": -60
+        },
+        {
+          "x": 1660,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "from": "mcp25151:SCK",
+      "to": "esp32s31:18",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 1860,
+          "y": -20
+        },
+        {
+          "x": 1640,
+          "y": -20
+        },
+        {
+          "x": 1640,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "from": "mcp25153:CS",
+      "to": "esp32s33:15",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 3340,
+          "y": -140
+        },
+        {
+          "x": 3220,
+          "y": -140
+        },
+        {
+          "x": 3220,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "from": "mcp25153:SO",
+      "to": "esp32s33:16",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 3360,
+          "y": -100
+        },
+        {
+          "x": 3180,
+          "y": -100
+        },
+        {
+          "x": 3180,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w23",
+      "from": "mcp25153:SI",
+      "to": "esp32s33:17",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 3380,
+          "y": -60
+        },
+        {
+          "x": 3140,
+          "y": -60
+        },
+        {
+          "x": 3140,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "from": "mcp25153:SCK",
+      "to": "esp32s33:18",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 3400,
+          "y": -20
+        },
+        {
+          "x": 3100,
+          "y": -20
+        },
+        {
+          "x": 3100,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "from": "esp32s31:41",
+      "to": "btn3:1b",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1980,
+          "y": 120
+        }
+      ]
+    },
+    {
+      "id": "w26",
+      "from": "esp32s31:40",
+      "to": "btn1:1b",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2020,
+          "y": 140
+        },
+        {
+          "x": 2020,
+          "y": 180
+        },
+        {
+          "x": 2100,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "from": "esp32s31:39",
+      "to": "btn4:1b",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2060,
+          "y": 160
+        },
+        {
+          "x": 2060,
+          "y": 140
+        },
+        {
+          "x": 2220,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "from": "esp32s31:38",
+      "to": "btn2:1b",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2100,
+          "y": 180
+        },
+        {
+          "x": 2100,
+          "y": 100
+        },
+        {
+          "x": 2340,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w29",
+      "from": "esp32s31:9",
+      "to": "btn5:1a",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1700,
+          "y": 280
+        }
+      ]
+    },
+    {
+      "id": "w30",
+      "from": "btn5:2b",
+      "to": "esp32s31:G",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1580,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": "w31",
+      "from": "btn3:2a",
+      "to": "esp32s31:Gc",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2040,
+          "y": 320
+        },
+        {
+          "x": 1980,
+          "y": 320
+        },
+        {
+          "x": 1980,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w32",
+      "from": "btn1:2a",
+      "to": "esp32s31:Gc",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2160,
+          "y": 360
+        },
+        {
+          "x": 2020,
+          "y": 360
+        },
+        {
+          "x": 2020,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w33",
+      "from": "btn4:2a",
+      "to": "esp32s31:Gc",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2280,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w34",
+      "from": "btn2:2a",
+      "to": "esp32s31:Gc",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2400,
+          "y": 320
+        },
+        {
+          "x": 2140,
+          "y": 320
+        },
+        {
+          "x": 2140,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w35",
+      "from": "esp32s31:Gb",
+      "to": "estop1:2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 1980,
+          "y": 0
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w36",
+      "from": "estop1:1",
+      "to": "r1:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 2060,
+          "y": -460
+        },
+        {
+          "x": 60,
+          "y": -460
+        },
+        {
+          "x": 60,
+          "y": 0
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w37",
+      "from": "esp32s32:3V3",
+      "to": "r1:2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 220,
+          "y": 0
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w38",
+      "from": "r1:1",
+      "to": "esp32s32:4",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 20,
+          "y": 0
+        },
+        {
+          "x": 20,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "id": "w39",
+      "from": "lj12a34:OUT",
+      "to": "esp32s32:11",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 20,
+          "y": 320
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w40",
+      "from": "lj12a33:OUT",
+      "to": "esp32s32:12",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -120,
+          "y": 340
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w41",
+      "from": "lj12a31:OUT",
+      "to": "esp32s32:13",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -260,
+          "y": 360
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w42",
+      "from": "lj12a32:OUT",
+      "to": "esp32s32:14",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -400,
+          "y": 380
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w43",
+      "from": "vcc1:VCC",
+      "to": "lj12a32:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -520,
+          "y": 280
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w44",
+      "from": "lj12a31:VCC",
+      "to": "lj12a32:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -360,
+          "y": 280
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w45",
+      "from": "lj12a33:VCC",
+      "to": "lj12a31:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -220,
+          "y": 280
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w46",
+      "from": "lj12a34:VCC",
+      "to": "lj12a33:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -80,
+          "y": 280
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w47",
+      "from": "lj12a34:GND",
+      "to": "lj12a33:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 0,
+          "y": 300
+        },
+        {
+          "x": -140,
+          "y": 300
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w48",
+      "from": "lj12a34:GND",
+      "to": "lj12a31:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 0,
+          "y": 300
+        },
+        {
+          "x": -280,
+          "y": 300
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w49",
+      "from": "lj12a34:GND",
+      "to": "lj12a32:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 0,
+          "y": 300
+        },
+        {
+          "x": -420,
+          "y": 300
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w50",
+      "from": "esp32s32:G",
+      "to": "lj12a34:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 0,
+          "y": 420
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w51",
+      "from": "esp32s32:19",
+      "to": "e3f2beam2:OUT",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 500,
+          "y": 380
+        },
+        {
+          "x": 500,
+          "y": 520
+        },
+        {
+          "x": 680,
+          "y": 520
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w52",
+      "from": "e3f2beam1:OUT",
+      "to": "esp32s32:20",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 680,
+          "y": 360
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w53",
+      "from": "e3f2beam1:E+",
+      "to": "vcc2:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 500,
+          "y": 340
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w54",
+      "from": "e3f2beam2:E+",
+      "to": "e3f2beam1:E+",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 540,
+          "y": 420
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w55",
+      "from": "e3f2beam1:VCC",
+      "to": "e3f2beam2:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 640,
+          "y": 420
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w56",
+      "from": "e3f2beam1:E+",
+      "to": "e3f2beam1:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 600,
+          "y": 340
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w57",
+      "from": "e3f2beam1:GND",
+      "to": "e3f2beam1:E-",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 620,
+          "y": 340
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w58",
+      "from": "e3f2beam1:GND",
+      "to": "e3f2beam2:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 660,
+          "y": 420
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w59",
+      "from": "e3f2beam2:GND",
+      "to": "e3f2beam2:E-",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 620,
+          "y": 500
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w60",
+      "from": "esp32s32:Gd",
+      "to": "e3f2beam2:E-",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 480,
+          "y": 420
+        },
+        {
+          "x": 480,
+          "y": 500
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w61",
+      "from": "hx7112:GND",
+      "to": "hx7111:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": -320,
+          "y": -40
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w62",
+      "from": "hx7111:VCC",
+      "to": "hx7112:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -120,
+          "y": -20
+        },
+        {
+          "x": -400,
+          "y": -20
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w63",
+      "from": "esp32s32:3V3b",
+      "to": "hx7111:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -120,
+          "y": 20
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w64",
+      "from": "esp32s32:5",
+      "to": "hx7112:DT",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -440,
+          "y": 80
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w65",
+      "from": "esp32s32:6",
+      "to": "hx7112:SCK",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -420,
+          "y": 100
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w66",
+      "from": "esp32s32:7",
+      "to": "hx7111:DT",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 120,
+          "y": 120
+        },
+        {
+          "x": 120,
+          "y": 40
+        },
+        {
+          "x": -160,
+          "y": 40
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w67",
+      "from": "esp32s32:8",
+      "to": "hx7111:SCK",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 80,
+          "y": 220
+        },
+        {
+          "x": 80,
+          "y": 60
+        },
+        {
+          "x": -140,
+          "y": 60
+        }
+      ],
+      "gauge": 18
+    },
+    {
+      "id": "w68",
+      "from": "mg996r1:GND",
+      "to": "mg996r2:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2480,
+          "y": 500
+        }
+      ],
+      "gauge": 12
+    },
+    {
+      "id": "w69",
+      "from": "mg996r1:VCC",
+      "to": "mg996r2:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2480,
+          "y": 480
+        }
+      ],
+      "gauge": 12
+    },
+    {
+      "id": "w70",
+      "from": "esp32s33:14",
+      "to": "mg996r2:PWM",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 2580,
+          "y": 380
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w71",
+      "from": "mg996r1:PWM",
+      "to": "esp32s33:13",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 2380,
+          "y": 360
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w72",
+      "from": "solenoid1:1",
+      "to": "mosfet1:D",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2580,
+          "y": 220
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w73",
+      "from": "solenoid2:1",
+      "to": "mosfet2:D",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2580,
+          "y": 100
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w74",
+      "from": "esp32s33:5V",
+      "to": "mg996r2:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2560,
+          "y": 400
+        },
+        {
+          "x": 2560,
+          "y": 480
+        }
+      ],
+      "gauge": 12
+    },
+    {
+      "id": "w75",
+      "from": "esp32s33:G",
+      "to": "mg996r2:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2540,
+          "y": 420
+        },
+        {
+          "x": 2540,
+          "y": 500
+        }
+      ],
+      "gauge": 12
+    },
+    {
+      "id": "w76",
+      "from": "esp32s33:11",
+      "to": "mosfet1:G",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 2480,
+          "y": 320
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w77",
+      "from": "mosfet2:G",
+      "to": "esp32s33:12",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 2460,
+          "y": 100
+        },
+        {
+          "x": 2460,
+          "y": 340
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w78",
+      "from": "diode2:C",
+      "to": "solenoid1:2",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2680,
+          "y": 240
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w79",
+      "from": "diode2:A",
+      "to": "solenoid1:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2620,
+          "y": 240
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w80",
+      "from": "diode1:C",
+      "to": "solenoid2:2",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2680,
+          "y": 120
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w81",
+      "from": "diode1:A",
+      "to": "solenoid2:1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2620,
+          "y": 120
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w82",
+      "from": "vcc3:VCC",
+      "to": "solenoid2:2",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2680,
+          "y": 40
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w83",
+      "from": "diode1:C",
+      "to": "solenoid1:2",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 2680,
+          "y": 180
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w84",
+      "from": "mosfet1:S",
+      "to": "mosfet2:S",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2500,
+          "y": 160
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w85",
+      "from": "mosfet1:S",
+      "to": "esp32s33:G",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 2500,
+          "y": 280
+        },
+        {
+          "x": 3180,
+          "y": 280
+        },
+        {
+          "x": 3180,
+          "y": 420
+        }
+      ],
+      "gauge": 16
+    },
+    {
+      "id": "w86",
+      "from": "hx7111:GND",
+      "to": "esp32s32:Gb",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 130,
+          "y": -40
+        },
+        {
+          "x": 130,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "w88",
+      "from": "esp32s31:4",
+      "to": "saa10641:SCL",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 1520,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "id": "w89",
+      "from": "esp32s31:5",
+      "to": "saa10641:SDA",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 1500,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "w90",
+      "from": "esp32s31:G",
+      "to": "saa10641:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1480,
+          "y": 420
+        }
+      ]
+    },
+    {
+      "id": "w91",
+      "from": "gm28041:U",
+      "to": "drv83131:OUT1",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3900,
+          "y": 160
+        }
+      ],
+      "gauge": 10
+    },
+    {
+      "id": "w92",
+      "from": "gm28041:V",
+      "to": "drv83131:OUT2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": 3900,
+          "y": 180
+        }
+      ],
+      "gauge": 10
+    },
+    {
+      "id": "w93",
+      "from": "gm28041:W",
+      "to": "drv83131:OUT3",
+      "color": "#2f6fed",
+      "bends": [
+        {
+          "x": 3900,
+          "y": 200
+        }
+      ],
+      "gauge": 10
+    },
+    {
+      "id": "w94",
+      "from": "drv83131:IN1",
+      "to": "esp32s33:42",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 3560,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w96",
+      "from": "drv83131:IN2",
+      "to": "esp32s33:40",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 3560,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w95",
+      "from": "drv83131:IN3",
+      "to": "esp32s33:38",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 3560,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w97",
+      "from": "drv83131:EN1",
+      "to": "esp32s33:2",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 3640,
+          "y": 120
+        },
+        {
+          "x": 3640,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "w98",
+      "from": "drv83131:EN2",
+      "to": "esp32s33:2",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 3600,
+          "y": 160
+        },
+        {
+          "x": 3600,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "w99",
+      "from": "drv83131:EN3",
+      "to": "esp32s33:2",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 3520,
+          "y": 200
+        },
+        {
+          "x": 3520,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "id": "w100",
+      "from": "drv83131:nFAULT",
+      "to": "esp32s33:0",
+      "color": "#8a5cf5",
+      "bends": [
+        {
+          "x": 3560,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "id": "w101",
+      "from": "gm28041:SDA",
+      "to": "esp32s33:21",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 3880,
+          "y": 280
+        },
+        {
+          "x": 3880,
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "w102",
+      "from": "gm28041:SCL",
+      "to": "esp32s33:20",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": 3920,
+          "y": 260
+        },
+        {
+          "x": 3920,
+          "y": 360
+        }
+      ]
+    },
+    {
+      "id": "w103",
+      "from": "gm28041:GND",
+      "to": "esp32s33:Gc",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 3900,
+          "y": 240
+        },
+        {
+          "x": 3900,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w105",
+      "from": "vcc4:VCC",
+      "to": "drv83131:VM",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3860,
+          "y": 100
+        }
+      ],
+      "gauge": 10
+    },
+    {
+      "id": "w106",
+      "from": "drv83131:GND",
+      "to": "gnd1:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 3860,
+          "y": 240
+        }
+      ],
+      "gauge": 10
+    },
+    {
+      "id": "w107",
+      "from": "saa10641:ADR",
+      "to": "saa10641:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 1520,
+          "y": -20
+        }
+      ]
+    },
+    {
+      "id": "w87",
+      "from": "saa10641:VCC",
+      "to": "esp32s31:5V",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 1460,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "id": "w108",
+      "from": "drv83131:nSLEEP",
+      "to": "drv83131:nRESET",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3660,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "id": "w109",
+      "from": "esp32s33:3V3b",
+      "to": "drv83131:nRESET",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3060,
+          "y": 20
+        },
+        {
+          "x": 3060,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "id": "w110",
+      "from": "drv83131:PGND",
+      "to": "drv83131:GND",
+      "color": "#000000",
+      "bends": [
+        {
+          "x": 3860,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w111",
+      "from": "drv83131:nSLEEP",
+      "to": "gm28041:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": 3800,
+          "y": 220
+        }
+      ]
+    }
+  ],
+  "drawings": [
+    {
+      "id": "d1",
+      "kind": "box",
+      "points": [
+        {
+          "x": 2450.420632667036,
+          "y": -438.2944433509397
+        },
+        {
+          "x": 1391.0837575822686,
+          "y": 327.83311809429387
+        }
+      ],
+      "color": "blue",
+      "width": "thin"
+    }
+  ],
+  "projects": {
+    "esp32s31": {
+      "files": {
+        "sketch.ino": "#include <Arduino.h>\n#include <Wire.h>\n#if __has_include(<esp_random.h>)\n#include <esp_random.h>\n#else\n#include <esp_system.h>\n#endif\n\n#include <SPI.h>\n#include <mcp_can.h>\n\nMCP_CAN bus(15);\nbool canReady = false, connected = false;\nuint32_t lastRx = 0, lastTx = 0, lastInit = 0;\nuint32_t txErrors = 0, rxErrors = 0;\nbyte lastCanFlags = 0;\nconstexpr uint32_t HB_MS = 100, LINK_MS = 400;\n\nvoid initBus() {\n  lastInit = millis();\n  canReady = bus.begin(MCP_ANY, CAN_500KBPS, MCP_8MHZ) == CAN_OK &&\n             bus.setMode(MCP_NORMAL) == CAN_OK;\n  Serial.println(canReady ? \"CAN OK, czekam na heartbeat\" : \"BLAD MCP2515\");\n}\n\nbool sendFrame(unsigned long id, byte size, byte* payload) {\n  if (!canReady) return false;\n  if (bus.sendMsgBuf(id, 0, size, payload) == CAN_OK) return true;\n  ++txErrors;\n  return false;\n}\n\nbool tx(unsigned long id, byte value) {\n  return sendFrame(id, 1, &value);\n}\n\nuint32_t unpack32(const byte* data) {\n  uint32_t value = 0;\n  for (int i=0; i<4; ++i) value |= uint32_t(data[i]) << (8*i);\n  return value;\n}\n\nvoid pack32(byte* data, uint32_t value) {\n  for (int i=0; i<4; ++i) data[i] = value >> (8*i);\n}\n\nbool serviceBus() {\n  if (canReady) {\n    byte flags = bus.getError();\n    if (flags != lastCanFlags) {\n      lastCanFlags = flags;\n      if (flags) Serial.printf(\"MCP2515 EFLG=%02X TEC=%u REC=%u\\n\",\n                               flags, bus.errorCountTX(), bus.errorCountRX());\n    }\n    if (flags & 0x20) { // TXBO\n      canReady = false;\n      connected = false;\n      lastInit = millis();\n    }\n  }\n  if (!canReady && millis() - lastInit >= 2000) initBus();\n  return canReady;\n}\n\nvoid heartbeatRx() {\n  lastRx = millis();\n  if (!connected) Serial.println(\"CAN polaczono\");\n  connected = true;\n}\n\nvoid heartbeatTx(unsigned long id) {\n  uint32_t now = millis();\n  if (now - lastTx >= HB_MS) {\n    lastTx = now;\n    tx(id, 1);\n  }\n}\n\n\nbyte pendingFloors = 0, pendingFloor = 0, attempts = 0;\nuint32_t token = 0, lastAttempt = 0;\nconstexpr uint32_t ACK_MS = 350;\nconstexpr byte MAX_ATTEMPTS = 4;\nbool waitingAck = false;\n\nconst byte buttons[]={41,40,39,38,9};\nbool stable[5], raw[5];\nuint32_t changed[5]={};\nbyte currentFloor=255, direction=255, doorState=255, requests=0;\nbool inhibited=true;\n\nconst char* doorStateName(byte state) {\n  static const char* const names[] = {\n    \"sterowanie nieaktywne\",\n    \"w trakcie odryglowywania\",\n    \"w trakcie otwierania\",\n    \"otwarte\",\n    \"otwarte – oczekiwanie na ponowne zamknięcie\",\n    \"w trakcie zamykania\",\n    \"zamknięte – w trakcie ryglowania\",\n    \"zamknięte i zaryglowane\",\n    \"awaria drzwi\"\n  };\n  if (state >= sizeof(names)/sizeof(names[0])) return \"stan nieznany\";\n  return names[state];\n}\n\nbyte destination=255;\nbool betweenFloors=false;\n\n// D1 = ostatnie osiagniete pietro, D4 = aktywny cel. Kropka oznacza przejazd.\nvoid refreshDisplay() {\n  constexpr byte digits[]={0x3F,0x06,0x5B,0x4F};\n  static uint32_t previous=0;\n  static bool first=true;\n  if (!first && millis()-previous<200) return;\n  previous=millis();\n  first=false;\n  bool valid=connected && currentFloor<=3;\n  byte left=valid ? digits[currentFloor] : 0x40;\n  if (valid && betweenFloors) left|=0x80;\n  byte right=valid && destination<=3 ? digits[destination] : 0x40;\n  Wire.beginTransmission(0x38);\n  Wire.write(byte(0));\n  Wire.write(0x47);\n  Wire.write(left);\n  Wire.write(byte(0));\n  Wire.write(byte(0));\n  Wire.write(right);\n  static bool error=false;\n  bool failed=Wire.endTransmission()!=0;\n  if (failed && !error) Serial.println(\"Brak SAA1064 pod 0x38\");\n  error=failed;\n}\n\nvoid displayPanel() {\n  Serial.printf(\"Pietro=%u Kierunek=%u Drzwi=%s Kolejka=%02X Blokada=%u\\n\",\n    currentFloor,direction,doorStateName(doorState),requests,inhibited);\n}\n\nvoid supervise() {\n  if (connected && millis()-lastRx>=LINK_MS) {\n    connected=false;\n    Serial.println(\"Utrata MCU\");\n  }\n  if (!connected || inhibited) {\n    waitingAck=false;\n    pendingFloors=0;\n  }\n}\n\nvoid handleFrame(unsigned long id, byte len, byte* d) {\n  if (id == 0x202) {\n    if (len != 6 || !waitingAck || unpack32(d) != token ||\n        d[4] != pendingFloor || d[5] > 1) return;\n    Serial.printf(\"Cel %u: %s\\n\", pendingFloor, d[5] ? \"odrzucony\" : \"potwierdzony\");\n    waitingAck = false;\n    return;\n  }\n  if (id==0x203 && len==1) Serial.printf(\"Diagnostyka %u\\n\",d[0]);\n  if (id!=0x301 || len!=7 || (d[5]>3 && d[5]!=255) || d[6]>1 || d[0]>3 || d[1]>2 || d[2]>8 || d[3]>15 || d[4]>1) return;\n  bool update=destination!=d[5] || !connected || currentFloor!=d[0] || direction!=d[1] ||\n              doorState!=d[2] || requests!=d[3] || inhibited!=bool(d[4]);\n  heartbeatRx();\n  destination=d[5];\n  betweenFloors=d[6];\n  currentFloor=d[0];\n  direction=d[1];\n  doorState=d[2];\n  requests=d[3];\n  inhibited=d[4];\n  if (update) displayPanel();\n}\n// Ograniczony budzet ramek, aby nie zaglodzic pozostalych zadan.\nvoid receiveCAN() {\n  for (int i = 0; i < 12 && bus.checkReceive() == CAN_MSGAVAIL; ++i) {\n    unsigned long id;\n    byte len = 0, data[8] = {};\n    if (bus.readMsgBuf(&id, &len, data) != CAN_OK) {\n      ++rxErrors;\n      break;\n    }\n    supervise();\n    handleFrame(id, len, data);\n  }\n}\n\nvoid sendRequests() {\n  supervise();\n  if (!connected || inhibited) return;\n  uint32_t now = millis();\n  if (waitingAck && now-lastAttempt < ACK_MS) return;\n  if (waitingAck && attempts >= MAX_ATTEMPTS) {\n    Serial.printf(\"Brak ACK dla pietra %u\\n\", pendingFloor);\n    waitingAck = false;\n  }\n  if (!waitingAck) {\n    if (!pendingFloors) return;\n    for (pendingFloor=0; !(pendingFloors & (1<<pendingFloor)); ++pendingFloor) {}\n    pendingFloors &= ~(1<<pendingFloor);\n    ++token;\n    attempts = 0;\n    waitingAck = true;\n  }\n  byte payload[5];\n  pack32(payload, token);\n  payload[4] = pendingFloor;\n  sendFrame(0x100, 5, payload);\n  lastAttempt = now;\n  ++attempts;\n}\n\n\nvoid setup() {\n  Serial.begin(115200);\n  Wire.begin(5,4,100000);\n  SPI.begin(18,16,17,15);\n  token=esp_random();\n  for (int i=0;i<5;++i) {\n    pinMode(buttons[i],INPUT_PULLUP);\n    raw[i]=stable[i]=digitalRead(buttons[i]);\n  }\n  initBus();\n}\n\nvoid loop() {\n  if (!serviceBus()) { supervise(); refreshDisplay(); return; }\n  receiveCAN();\n  supervise();\n  heartbeatTx(0x300);\n  uint32_t now=millis();\n  for (int i=0;i<5;++i) {\n    bool value=digitalRead(buttons[i]);\n    if (value!=raw[i]) {\n      raw[i]=value;\n      changed[i]=now;\n    }\n    if (value==stable[i] || now-changed[i]<30) continue;\n    stable[i]=value;\n    if (value || !connected || inhibited) continue;\n    if (i==4) tx(0x110,1);\n    else if (!waitingAck || pendingFloor!=i) pendingFloors |= 1<<i;\n  }\n  sendRequests();\n  refreshDisplay();\n}\n\n\n\n"
+      },
+      "main": "sketch.ino"
+    },
+    "esp32s32": {
+      "files": {
+        "sketch.ino": "#include <Arduino.h>\n#include <HX711.h>\n#include <SPI.h>\n#include <mcp_can.h>\n\nMCP_CAN bus(15);\nbool canReady = false, connected = false;\nuint32_t lastRx = 0, lastTx = 0, lastInit = 0;\nuint32_t txErrors = 0, rxErrors = 0;\nbyte lastCanFlags = 0;\nconstexpr uint32_t HB_MS = 100, LINK_MS = 400;\n\nvoid initBus() {\n  lastInit = millis();\n  canReady = bus.begin(MCP_ANY, CAN_500KBPS, MCP_8MHZ) == CAN_OK &&\n             bus.setMode(MCP_NORMAL) == CAN_OK;\n  Serial.println(canReady ? \"CAN OK, czekam na heartbeat\" : \"BLAD MCP2515\");\n}\n\nbool sendFrame(unsigned long id, byte size, byte* payload) {\n  if (!canReady) return false;\n  if (bus.sendMsgBuf(id, 0, size, payload) == CAN_OK) return true;\n  ++txErrors;\n  return false;\n}\n\nbool tx(unsigned long id, byte value) {\n  return sendFrame(id, 1, &value);\n}\n\nuint32_t unpack32(const byte* data) {\n  uint32_t value = 0;\n  for (int i=0; i<4; ++i) value |= uint32_t(data[i]) << (8*i);\n  return value;\n}\n\nvoid pack32(byte* data, uint32_t value) {\n  for (int i=0; i<4; ++i) data[i] = value >> (8*i);\n}\n\nbool serviceBus() {\n  if (canReady) {\n    byte flags = bus.getError();\n    if (flags != lastCanFlags) {\n      lastCanFlags = flags;\n      if (flags) Serial.printf(\"MCP2515 EFLG=%02X TEC=%u REC=%u\\n\",\n                               flags, bus.errorCountTX(), bus.errorCountRX());\n    }\n    if (flags & 0x20) { // TXBO\n      canReady = false;\n      connected = false;\n      lastInit = millis();\n    }\n  }\n  if (!canReady && millis() - lastInit >= 2000) initBus();\n  return canReady;\n}\n\n\nHX711 leftScale,rightScale;\nconst byte sensors[]={4,14,13,12,11};\nbool stable[5], raw[5];\nuint32_t changed[5]={};\nuint32_t lastLeft=0,lastRight=0;\nbool forceSeen[2]={}, zeroSet=false;\nint32_t forceRaw[2]={}, forceZero[2]={}, span[2]={};\nuint32_t lastForce[2]={};\nbyte doorsMask=0, localBeamMask=0;\n\nvoid sampleForce(HX711& sensor, int side) {\n  if (!sensor.is_ready()) return;\n  forceRaw[side]=sensor.read();\n  lastForce[side]=millis();\n  forceSeen[side]=true;\n}\n\nvoid pressure(int side, unsigned long id, uint32_t& last) {\n  uint32_t now = millis();\n  if (now-last < 200 || !forceSeen[side] || now-lastForce[side]>=350) return;\n  last = now;\n  int32_t value = forceRaw[side];\n  byte b[4];\n  for (int i=0;i<4;i++) b[i] = uint32_t(value) >> (8*i);\n  sendFrame(id, 4, b);\n}\n\nconstexpr byte laserPins[] = {19, 20}; // Odbiorniki na 8 cm i 80 cm\nconstexpr byte beamPresentLevel = LOW;\nconstexpr uint32_t BEAM_CLEAR_MS = 50;\nuint32_t blockedAt[2]={};\nvoid readBeams() {\n  uint32_t now = millis();\n  byte clearMask = 0;\n  for (int i=0; i<2; ++i) {\n    if (digitalRead(laserPins[i]) != beamPresentLevel) blockedAt[i] = now;\n    else if (now-blockedAt[i] >= BEAM_CLEAR_MS) clearMask |= 1<<i;\n  }\n  localBeamMask=clearMask;\n}\n\nbool forceReady() {\n  uint32_t now=millis();\n  return forceSeen[0] && forceSeen[1] && now-lastForce[0]<350 && now-lastForce[1]<350 &&\n         span[0]!=0 && span[1]!=0;\n}\n\nbool pressureAbove(float fraction) {\n  if (!forceReady()) return false;\n  for (int i=0;i<2;++i)\n    if (float(forceRaw[i]-forceZero[i])/float(span[i])>=fraction) return true;\n  return false;\n}\n\nvoid doorCommands() {\n  if (!Serial.available()) return;\n  char command=Serial.read();\n  if (command=='?') {\n    Serial.printf(\"RAW=%ld/%ld kalibracja=%u\\n\",long(forceRaw[0]),long(forceRaw[1]),forceReady());\n    return;\n  }\n  bool stationary = doorsMask==9;\n  if (command=='t' && stationary && forceSeen[0] && forceSeen[1] &&\n      millis()-lastForce[0]<350 && millis()-lastForce[1]<350) {\n    for (int i=0;i<2;++i) {\n      forceZero[i]=forceRaw[i];\n      span[i]=0;\n    }\n    zeroSet=true;\n    Serial.println(\"Tara zapisana. Przyloz obciazenie 500 g osobno i wpisz l lub p.\");\n  } else if ((command=='l' || command=='p') && stationary && zeroSet) {\n    int i=command=='p';\n    if (!forceSeen[i] || millis()-lastForce[i]>=350) return;\n    int32_t delta=forceRaw[i]-forceZero[i];\n    if (delta>-32 && delta<32) { Serial.println(\"Za mala roznica do kalibracji\"); return; }\n    span[i]=delta;\n    Serial.println(\"Punkt 500 g zapisany\");\n  }\n}\n\n\nvoid setup() {\n  Serial.begin(115200);\n  SPI.begin(18,16,17,15);\n  for (int i=0;i<5;++i) {\n    pinMode(sensors[i],INPUT_PULLUP);\n    stable[i]=raw[i]=digitalRead(sensors[i]);\n  }\n  for (byte pin:laserPins) pinMode(pin,INPUT_PULLUP);\n  leftScale.begin(5,6);\n  rightScale.begin(7,8);\n  initBus();\n}\n\nvoid loop() {\n  bool online=serviceBus();\n  uint32_t now=millis();\n  doorsMask=0;\n  for (int i=0;i<5;++i) {\n    bool value=digitalRead(sensors[i]);\n    if (value!=raw[i]) {\n      raw[i]=value;\n      changed[i]=now;\n    }\n    if ((i==0 && value) || now-changed[i]>=30) stable[i]=value;\n    if (i && !stable[i] && !raw[i]) doorsMask |= 1<<(i-1);\n  }\n  readBeams();\n  sampleForce(leftScale,0);\n  sampleForce(rightScale,1);\n  doorCommands();\n  if (!online) return;\n  // 0x080: licznik, STOP, K1..K4, bariery, gotowosc HX, prog nacisku.\n  static byte sequence=0;\n  static uint32_t previous=0xFFFFFFFF;\n  uint32_t state=stable[0] | (doorsMask<<1) | (localBeamMask<<5) |\n                 (forceReady()<<7) | (pressureAbove(1.0f)<<8);\n  if (state!=previous || millis()-lastTx>=50) {\n    byte packet[]={sequence,byte(stable[0]),doorsMask,localBeamMask,\n                   byte(forceReady()),byte(pressureAbove(1.0f))};\n    if (sendFrame(0x080,6,packet)) {\n      previous=state;\n      ++sequence;\n      lastTx=millis();\n    }\n  }\n  pressure(0,0x103,lastLeft);\n  pressure(1,0x104,lastRight);\n  for (int i=0; i<12 && bus.checkReceive()==CAN_MSGAVAIL; ++i) {\n    unsigned long id;\n    byte len,data[8];\n    if (bus.readMsgBuf(&id,&len,data)!=CAN_OK) break;\n  }\n}\n\n"
+      },
+      "main": "sketch.ino"
+    },
+    "esp32s33": {
+      "files": {
+        "sketch.ino": "#include <Arduino.h>\n#include <Wire.h>\n#include <SimpleFOC.h>\n#include <ESP32Servo.h>\n#include <SPI.h>\n#include <mcp_can.h>\n\nMCP_CAN bus(15);\nbool canReady = false, connected = false;\nuint32_t lastRx = 0, lastTx = 0, lastInit = 0;\nuint32_t txErrors = 0, rxErrors = 0;\nbyte lastCanFlags = 0;\nconstexpr uint32_t HB_MS = 100, LINK_MS = 400;\n\nvoid initBus() {\n  lastInit = millis();\n  canReady = bus.begin(MCP_ANY, CAN_500KBPS, MCP_8MHZ) == CAN_OK &&\n             bus.setMode(MCP_NORMAL) == CAN_OK;\n  Serial.println(canReady ? \"CAN OK, czekam na heartbeat\" : \"BLAD MCP2515\");\n}\n\nbool sendFrame(unsigned long id, byte size, byte* payload) {\n  if (!canReady) return false;\n  if (bus.sendMsgBuf(id, 0, size, payload) == CAN_OK) return true;\n  ++txErrors;\n  return false;\n}\n\nbool tx(unsigned long id, byte value) {\n  return sendFrame(id, 1, &value);\n}\n\nuint32_t unpack32(const byte* data) {\n  uint32_t value = 0;\n  for (int i=0; i<4; ++i) value |= uint32_t(data[i]) << (8*i);\n  return value;\n}\n\nvoid pack32(byte* data, uint32_t value) {\n  for (int i=0; i<4; ++i) data[i] = value >> (8*i);\n}\n\nbool serviceBus() {\n  if (canReady) {\n    byte flags = bus.getError();\n    if (flags != lastCanFlags) {\n      lastCanFlags = flags;\n      if (flags) Serial.printf(\"MCP2515 EFLG=%02X TEC=%u REC=%u\\n\",\n                               flags, bus.errorCountTX(), bus.errorCountRX());\n    }\n    if (flags & 0x20) { // TXBO\n      canReady = false;\n      connected = false;\n      lastInit = millis();\n    }\n  }\n  if (!canReady && millis() - lastInit >= 2000) initBus();\n  return canReady;\n}\n\nvoid heartbeatRx() {\n  lastRx = millis();\n  if (!connected) Serial.println(\"CAN polaczono\");\n  connected = true;\n}\n\nconstexpr uint32_t STATUS_MS = 200, DOOR_MS = 3000;\nconstexpr byte NONE = 255;\nbool stopKnown = false, doorKnown = false, stopped = true;\nuint32_t intermediateSince[2] = {};\nbyte doors = 0, queue = 0, target = NONE, floorNow = 0;\nenum Motion { IDLE, WAIT_DOORS, UP, DOWN, BLOCKED };\nMotion motion = BLOCKED;\nbool automatic = true;\n// Mokxi GM2804, siedem par biegunow. Pozycja wieloobrotowa w radianach.\nconstexpr float FLOOR_RAD = 50.0f * 6.28318530718f;\nconstexpr float LANDING_TOL = 0.04f;\nconstexpr byte ENABLE_PIN = 2, FAULT_PIN = 0;\nMagneticSensorI2C encoder(AS5600_I2C);\nBLDCDriver3PWM bridge(42,40,38,ENABLE_PIN);\nBLDCMotor lift(7);\nbool motorReady=false, powered=false;\nfloat zeroAngle=0, positionRad=0, progressAngle=0;\nuint32_t lastProgress=0, lastProbe=0, stableSince=0;\nbool settling=false;\n\nbyte encoderError=0;\nbool encoderPresent() {\n  Wire.beginTransmission(0x36);\n  Wire.write(byte(0x0C));\n  encoderError=Wire.endTransmission(false);\n  if (encoderError) return false;\n  if (Wire.requestFrom(byte(0x36),byte(2))!=2) { encoderError=100; return false; }\n  Wire.read();\n  Wire.read();\n  return true;\n}\n\nvoid motorOff() {\n  if (powered) lift.disable();\n  digitalWrite(ENABLE_PIN,LOW);\n  powered=false;\n  settling=false;\n}\n\nvoid initLift() {\n  pinMode(ENABLE_PIN,OUTPUT);\n  pinMode(FAULT_PIN,INPUT_PULLUP);\n  motorOff();\n  Wire.begin(21,20,400000);\n  if (!encoderPresent()) {\n    Serial.printf(\"BLDC E1: AS5600 0x36, SDA21 SCL20, I2C kod=%u (100 = brak 2 bajtow)\\n\",encoderError);\n    return;\n  }\n  if (digitalRead(FAULT_PIN)==LOW) {\n    Serial.println(\"BLDC E2: nFAULT na GPIO0 = LOW przed kalibracja\");\n    return;\n  }\n  Serial.println(\"BLDC: AS5600 odpowiada, inicjalizacja PWM\");\n  encoder.init(&Wire);\n  Wire.setClock(400000);\n  lift.linkSensor(&encoder);\n  bridge.voltage_power_supply=12;\n  if (!bridge.init()) {\n    Serial.println(\"BLDC E3: inicjalizacja PWM GPIO42/40/38 lub EN GPIO2\");\n    return;\n  }\n  lift.linkDriver(&bridge);\n  lift.foc_modulation = FOCModulationType::SpaceVectorPWM;\n  lift.controller=MotionControlType::angle;\n  lift.voltage_limit=6;\n  lift.velocity_limit=10;\n  lift.P_angle.P=10;\n  lift.PID_velocity.P=0.2f;\n  lift.PID_velocity.I=20;\n  lift.PID_velocity.D=0;\n  lift.LPF_velocity.Tf=0.01f;\n  if (!lift.init()) {\n    Serial.println(\"BLDC E4: lift.init()\");\n    bridge.disable();\n    return;\n  }\n  Serial.println(\"BLDC: start kalibracji FOC\");\n  if (!lift.initFOC()) {\n    Serial.println(\"BLDC E5: initFOC(), sprawdz VM, nSLEEP/nRESET, EN, U/V/W i ruch enkodera\");\n    bridge.disable();\n    return;\n  }\n  powered=true;\n  motorOff();\n  encoder.update();\n  zeroAngle=float(lift.sensor_direction)*encoder.getAngle();\n  motorReady=encoderPresent() && digitalRead(FAULT_PIN)==HIGH;\n  if (!motorReady) Serial.printf(\"BLDC E6: po FOC I2C kod=%u nFAULT=%u\\n\",encoderError,digitalRead(FAULT_PIN));\n  lastProbe=millis();\n}\n\nbool atLanding() {\n  return motorReady && fabsf(positionRad-floorNow*FLOOR_RAD)<=LANDING_TOL;\n}\n\nvoid readPosition() {\n  if (!motorReady) return;\n  if (digitalRead(FAULT_PIN)==LOW ||\n      (millis()-lastProbe>=25 && !encoderPresent())) {\n    motorOff();\n    motorReady=false;\n    Serial.println(\"Blad DRV8313 lub AS5600. Reset symulacji.\");\n    return;\n  }\n  if (millis()-lastProbe>=25) lastProbe=millis();\n  encoder.update();\n  positionRad=float(lift.sensor_direction)*encoder.getAngle()-zeroAngle;\n  if (!isfinite(positionRad) || positionRad < -1 || positionRad > 3*FLOOR_RAD+1) {\n    motorOff();\n    motorReady=false;\n    Serial.println(\"Pozycja poza zakresem\");\n  }\n}\nbool seenRequest = false;\nuint32_t lastToken = 0;\nbyte lastFloor = 0, lastResult = 1;\n\n// Wpisz wspolczynnik impulsow ADC na niuton po kalibracji kazdej belki.\nconstexpr float countsPerNewton[2] = {0.0f, 0.0f};\nstruct ForceChannel {\n  bool seen = false;\n  bool tared = false;\n  float filtered = 0, zero = 0;\n  uint32_t timestamp = 0;\n};\nForceChannel force[2];\nbyte hxFlags = 0;\nbool hxHealthy[2] = {false,false};\n\nstruct Event { uint32_t time; const char* message; };\nEvent events[16] = {};\nbyte eventIndex = 0, eventCount = 0;\nvoid logEvent(const char* message) {\n  events[eventIndex] = {millis(), message};\n  eventIndex = (eventIndex+1)%16;\n  if (eventCount < 16) ++eventCount;\n  Serial.println(message);\n}\n\nbool moving() { return motion==UP || motion==DOWN; }\nbool canSelect() { return connected && stopKnown && !stopped && doorKnown; }\nbool doorFault() {\n  if (!doorKnown) return false;\n  uint32_t now = millis();\n  for (int i=0; i<2; ++i) {\n    byte pair = (doors >> (i*2)) & 3;\n    if (pair==3 || (pair==0 && now-intermediateSince[i]>=DOOR_MS)) return true;\n  }\n  return false;\n}\n\nbyte beamMask=0, hxFlagsPacket=0, lastSequence=0;\nbool sensorKnown=false, doorRequest=false;\nuint32_t lastSensor=0;\n\nbool safetyOnline() {\n  return canReady && connected && millis()-lastRx<LINK_MS &&\n         sensorKnown && millis()-lastSensor<STATUS_MS;\n}\nbool forceReady() { return safetyOnline() && (hxFlagsPacket&1); }\nbool pressureLimitReached() { return hxFlagsPacket&2; }\nbool laserClearNow() { return safetyOnline() && beamMask==3; }\nbool doorwayClear() { return laserClearNow(); }\nbool bothClosedNow() { return safetyOnline() && doors==6; }\nbool bothOpenNow() { return safetyOnline() && doors==9; }\n\n// Wylacznie makieta. Wyjscia rygli HIGH = wysun.\n// Zewnetrzne rezystory pull-down musza utrzymac wylaczenie przy resecie.\nconstexpr byte SERVO_L = 13, SERVO_R = 14, LOCK_L = 11, LOCK_R = 12;\nconstexpr int LEFT_CLOSED = 30, LEFT_OPEN = 150;\nconstexpr int RIGHT_CLOSED = 150, RIGHT_OPEN = 30;\nconstexpr uint32_t TRAVEL_MS = 2300, RETRY_MS = 1500, COOL_OFF_MS = 250;\nconstexpr uint32_t LOCK_SETTLE_MS = 250;\nconstexpr byte MAX_RETRIES = 3;\nenum DoorPhase { DISABLED, UNLOCKING, OPENING, OPEN, RETRY, CLOSING, LOCKING, LOCKED, FAULT };\nDoorPhase phase = DISABLED;\nServo leftDoor, rightDoor;\nuint32_t phaseAt = 0;\nbyte retries = 0;\nbool lockPower = false;\n\nvoid powerLocks(bool on) {\n  digitalWrite(LOCK_L, on ? HIGH : LOW);\n  digitalWrite(LOCK_R, on ? HIGH : LOW);\n  lockPower = on;\n}\n\nconst char* doorStateName(byte state) {\n  static const char* const names[] = {\n    \"sterowanie nieaktywne\",\n    \"w trakcie odryglowywania\",\n    \"w trakcie otwierania\",\n    \"otwarte\",\n    \"otwarte – oczekiwanie na ponowne zamknięcie\",\n    \"w trakcie zamykania\",\n    \"zamknięte – w trakcie ryglowania\",\n    \"zamknięte i zaryglowane\",\n    \"awaria drzwi\"\n  };\n  if (state >= sizeof(names)/sizeof(names[0])) return \"stan nieznany\";\n  return names[state];\n}\n\nvoid changePhase(byte next) {\n  phase = static_cast<DoorPhase>(next);\n  phaseAt = millis();\n  Serial.printf(\"Drzwi: %s\\n\",doorStateName(phase));\n}\n\n// 0 = otwarte, 120 = zamkniete. Kat zadany, bez sprzezenia z serwa.\nconstexpr int STROKE = LEFT_OPEN - LEFT_CLOSED;\nstatic_assert(STROKE==120 && RIGHT_CLOSED-RIGHT_OPEN==120, \"Skok drzwi\");\nconstexpr uint32_t MS_PER_DEGREE = 10;\nint travel = 0, travelStart = 0;\nbool passedMiddle = false;\nbool fromClosed = false;\n\nvoid driveAt(int degrees) {\n  travel = degrees;\n  leftDoor.write(LEFT_OPEN - travel);\n  rightDoor.write(RIGHT_OPEN + travel);\n}\n\nbool advanceDoor(bool closing, uint32_t elapsed) {\n  if (doors==0) passedMiddle=true;\n  int distance = int(elapsed/MS_PER_DEGREE);\n  int next = closing ? travelStart+distance : travelStart-distance;\n  if (next<0) next=0;\n  if (next>STROKE) next=STROKE;\n  if (travel!=next) driveAt(next);\n  return travel==(closing ? STROKE : 0) && passedMiddle;\n}\n\nbool attachDoors() {\n  if (!leftDoor.attached()) leftDoor.attach(SERVO_L);\n  if (!rightDoor.attached()) rightDoor.attach(SERVO_R);\n  return leftDoor.attached() && rightDoor.attached();\n}\n\nvoid doorFault(const char* reason) {\n  powerLocks(false);\n  if (leftDoor.attached()) leftDoor.detach();\n  if (rightDoor.attached()) rightDoor.detach();\n  if (phase!=FAULT) Serial.println(reason);\n  changePhase(FAULT);\n}\n\nvoid startOpening(bool retry) {\n  fromClosed = bothClosedNow() || phase==LOCKED || phase==LOCKING;\n  if (fromClosed) travel=STROKE;\n  if (phase==DISABLED || phase==FAULT) travel=bothOpenNow() ? 0 : STROKE;\n  bool reversing = phase==CLOSING && !lockPower;\n  powerLocks(false);\n  if (retry && retries<255) ++retries;\n  if (reversing) {\n    travelStart=travel;\n    passedMiddle=!fromClosed;\n    changePhase(OPENING);\n  } else changePhase(UNLOCKING);\n}\n\nvoid startClosing() {\n  if (!bothOpenNow()) return;\n  if (!laserClearNow() || !forceReady() || pressureLimitReached()) return;\n  if (!attachDoors()) { doorFault(\"Brak PWM serw\"); return; }\n  driveAt(0);\n  travelStart=0;\n  passedMiddle=false;\n  changePhase(CLOSING);\n}\n\n\nvoid doorButton(bool stoppedHere) {\n  if (!doorRequest) return;\n  doorRequest=false;\n  if (!stoppedHere) return;\n  if (phase==OPENING || phase==UNLOCKING) return;\n\n  retries = 0;\n  bool openAtRest = (phase==DISABLED || phase==FAULT) && bothOpenNow();\n  if (phase==OPEN || phase==RETRY || openAtRest) {\n    if (!laserClearNow() || !forceReady() || pressureLimitReached()) {\n      Serial.println(\"Zamykanie zablokowane: bariera lub tensometr\");\n      return;\n    }\n    startClosing();\n  } else {\n    startOpening(false);\n  }\n}\n\nvoid serviceDoor() {\n  uint32_t now=millis();\n  bool linkOK=safetyOnline() && !stopped && !doorFault();\n  bool stoppedHere=linkOK && !moving() && atLanding();\n  bool active=phase!=DISABLED && phase!=FAULT;\n  if (active && !linkOK) {\n    doorFault(\"Blad STOP lub lacznosci\");\n    return;\n  }\n  if (active && phase!=LOCKED && !stoppedHere) {\n    doorFault(\"Ruch kabiny podczas obslugi drzwi\");\n    return;\n  }\n  if ((doors&3)==3 || (doors&12)==12) {\n    if (phase!=FAULT) doorFault(\"Sprzeczne czujniki drzwi\");\n    return;\n  }\n  if (phase==DISABLED && stoppedHere && bothOpenNow()) {\n    if (!attachDoors()) { doorFault(\"Brak PWM serw\"); return; }\n    driveAt(0);\n    changePhase(OPEN);\n  }\n  if ((phase==OPEN || phase==RETRY) && doors!=9) {\n    doorFault(\"Utrata potwierdzenia otwarcia\");\n    return;\n  }\n  doorButton(stoppedHere);\n\n  now=millis();\n  uint32_t elapsed=now-phaseAt;\n  switch (phase) {\n    case UNLOCKING:\n      if (elapsed<COOL_OFF_MS) break;\n      if (!attachDoors()) { doorFault(\"Brak PWM serw\"); break; }\n      travelStart=travel;\n      passedMiddle=!fromClosed;\n      driveAt(travel);\n      changePhase(OPENING);\n      break;\n    case OPENING:\n      if (advanceDoor(false,elapsed) && bothOpenNow()) {\n        changePhase(retries && retries<=MAX_RETRIES ? RETRY : OPEN);\n        if (retries>MAX_RETRIES) Serial.println(\"Limit ponowien. Drzwi pozostaja otwarte.\");\n      } else if (elapsed>=TRAVEL_MS) doorFault(\"Brak potwierdzenia otwarcia\");\n      break;\n    case RETRY:\n      if (!laserClearNow() || !forceReady() || pressureLimitReached()) phaseAt=now;\n      else if (elapsed>=RETRY_MS) startClosing();\n      break;\n    case CLOSING:\n    case LOCKING:\n      if (!laserClearNow() || !forceReady() || pressureLimitReached()) {\n        startOpening(true);\n        break;\n      }\n      if (phase==CLOSING) {\n        if (advanceDoor(true,elapsed) && bothClosedNow()) {\n          powerLocks(true);\n          changePhase(LOCKING);\n        } else if (elapsed>=TRAVEL_MS) doorFault(\"Brak potwierdzenia zamkniecia\");\n      } else if (!bothClosedNow()) doorFault(\"Utrata krancowki podczas ryglowania\");\n      else if (elapsed>=LOCK_SETTLE_MS) changePhase(LOCKED);\n      break;\n    case LOCKED:\n      if (!bothClosedNow() || !forceReady()) doorFault(\"Utrata potwierdzenia zamkniecia lub HX711\");\n      else if (stoppedHere && (!laserClearNow() || pressureLimitReached())) startOpening(true);\n      break;\n    default:\n      break;\n  }\n}\n\n\nbool driveLocked() { return phase==LOCKED && lockPower && bothClosedNow(); }\nbool canMove() {\n  return motorReady && canSelect() && driveLocked() && doorwayClear() && forceReady() &&\n         !pressureLimitReached() && target!=NONE;\n}\n\nvoid haltSimulation() {\n  motorOff();\n  if (moving()) tx(0x201,0);\n  motion = IDLE;\n}\n\n\nvoid supervise() {\n  if (!canReady || millis()-lastRx>=LINK_MS) connected=false;\n  if (!canReady || millis()-lastSensor>=STATUS_MS) sensorKnown=false;\n  if (!safetyOnline()) {\n    if (stopKnown) logEvent(\"Brak aktualnych danych CCU lub SCU\");\n    stopKnown=doorKnown=false;\n    if (phase!=FAULT && phase!=DISABLED) doorFault(\"Brak lacznosci\");\n    doorRequest=false;\n  }\n  uint32_t now=millis();\n  static bool previousDoorFault = false;\n  bool fault = doorFault();\n  if (fault != previousDoorFault) {\n    previousDoorFault = fault;\n    logEvent(fault ? \"Drzwi: sprzeczne wskazania lub ponad 3 s w polozeniu posrednim\"\n                   : \"Drzwi: alarm ustapil lub dane utracono\");\n  }\n  if (!canSelect() || fault) {\n    doorRequest=false;\n    haltSimulation();\n    motion = BLOCKED;\n    queue = 0;\n    target = NONE;\n    if (seenRequest || !atLanding()) automatic=false;\n    // Po odrzuceniu stare zadanie nie moze ponownie trafic do kolejki.\n    lastResult = 1;\n  } else if (moving() && !canMove()) {\n    haltSimulation();\n    automatic = false;\n    logEvent(\"Przerwano symulowana jazde: drzwi lub bariera\");\n  }\n  for (int side=0; side<2; ++side) {\n    auto& channel = force[side];\n    bool healthy = connected && channel.seen && !(hxFlags&(1<<side)) &&\n                   now-channel.timestamp<1000;\n    if (!healthy) channel.seen = false;\n    if (healthy==hxHealthy[side]) continue;\n    hxHealthy[side] = healthy;\n    if (side==0) logEvent(healthy ? \"HX lewy: dane\" : \"HX lewy: brak danych\");\n    else logEvent(healthy ? \"HX prawy: dane\" : \"HX prawy: brak danych\");\n  }\n}\n\nvoid handleRequest(byte len, byte* data) {\n  if (len!=5 || data[4]>3) return;\n  uint32_t token = unpack32(data);\n  byte floor = data[4];\n  if (!seenRequest || token!=lastToken || floor!=lastFloor) {\n    seenRequest = true;\n    lastToken = token;\n    lastFloor = floor;\n    lastResult = canSelect() && !doorFault() ? 0 : 1;\n    if (lastResult==0) {\n      queue |= 1<<floor;\n      if (target==NONE) target=floor;\n    }\n  }\n  byte response[6];\n  pack32(response, token);\n  response[4] = floor;\n  response[5] = lastResult;\n  sendFrame(0x202, 6, response);\n}\n\nvoid handleFrame(unsigned long id, byte len, byte* data) {\n  if (id==0x100) {\n    handleRequest(len, data);\n    return;\n  }\n  if (id==0x103 || id==0x104) {\n    if (len!=4 || !connected) return;\n    auto& channel = force[id-0x103];\n    float raw = static_cast<int32_t>(unpack32(data));\n    if (channel.seen) channel.filtered += 0.25f*(raw-channel.filtered);\n    else channel.filtered = raw;\n    channel.seen = true;\n    channel.timestamp = millis();\n    return;\n  }\n\n  if (id==0x300 && len==1 && data[0]==1) heartbeatRx();\n  if (id==0x110 && len==1 && data[0]==1 && safetyOnline() && !moving() && atLanding() && !stopped)\n    doorRequest=true;\n  if (id!=0x080 || len!=6 || data[1]>1 || data[2]>15 ||\n      data[3]>3 || data[4]>1 || data[5]>1) return;\n  if (sensorKnown && data[0]==lastSequence) return;\n  lastSequence=data[0];\n  lastSensor=millis();\n  sensorKnown=true;\n  if (!connected) return;\n  if (!stopKnown || stopped!=bool(data[1])) logEvent(data[1]?\"STOP\":\"STOP zwolniony\");\n  stopped=data[1];\n  stopKnown=true;\n  for (int side=0;side<2;++side) {\n    byte mask=3<<(side*2);\n    if (!doorKnown || (doors&mask)!=(data[2]&mask)) intermediateSince[side]=lastSensor;\n  }\n  doors=data[2];\n  doorKnown=true;\n  beamMask=data[3];\n  hxFlagsPacket=data[4] | (data[5]<<1);\n  supervise();\n  serviceDoor();\n}\n// Ograniczony budzet ramek, aby nie zaglodzic pozostalych zadan.\nvoid receiveCAN() {\n  for (int i = 0; i < 12 && bus.checkReceive() == CAN_MSGAVAIL; ++i) {\n    unsigned long id;\n    byte len = 0, data[8] = {};\n    if (bus.readMsgBuf(&id, &len, data) != CAN_OK) {\n      ++rxErrors;\n      break;\n    }\n    supervise();\n    handleFrame(id, len, data);\n  }\n}\n\n\nvoid reportFloor(byte floor) {\n  floorNow = floor;\n  tx(0x200, floor);\n  if (floor!=target) return;\n  queue &= ~(1<<floor);\n  target = NONE;\n  haltSimulation();\n  Serial.printf(\"Osiagnieto pietro %u\\n\", floor);\n}\n\nvoid startTrip(bool up) {\n  if (!canMove() || up!=(target*FLOOR_RAD>positionRad) || (atLanding() && target==floorNow)) {\n    Serial.println(\"Blokada jazdy lub niewlasciwy kierunek\");\n    return;\n  }\n  motion = up ? UP : DOWN;\n  progressAngle=positionRad;\n  lastProgress=millis();\n  settling=false;\n  lift.target=zeroAngle+target*FLOOR_RAD;\n  lift.enable();\n  powered=true;\n  tx(0x201, up ? 1 : 2);\n}\n\nvoid serviceSimulation() {\n  if (!canSelect() || doorFault()) return;\n  if (target==NONE) {\n    for (byte floor=0; floor<4; ++floor) {\n      if (!(queue&(1<<floor))) continue;\n      target = floor;\n      break;\n    }\n  }\n  if (!moving() && target==floorNow && atLanding()) {\n    reportFloor(floorNow);\n    return;\n  }\n  if (!moving()) {\n    motion = target!=NONE && (doors!=0x06 || !doorwayClear() || !driveLocked()) ? WAIT_DOORS : IDLE;\n    if (automatic && canMove()) startTrip(target*FLOOR_RAD>positionRad);\n    return;\n  }\n  if (!canMove()) {\n    haltSimulation();\n    automatic=false;\n    return;\n  }\n  lift.loopFOC();\n  lift.move(zeroAngle+target*FLOOR_RAD);\n  float error=fabsf(positionRad-target*FLOOR_RAD);\n  uint32_t now=millis();\n  if (motion==UP && floorNow+1<target && positionRad>=(floorNow+1)*FLOOR_RAD)\n    reportFloor(floorNow+1);\n  if (motion==DOWN && floorNow>target+1 && positionRad<=(floorNow-1)*FLOOR_RAD)\n    reportFloor(floorNow-1);\n\n  if (error<=LANDING_TOL && fabsf(lift.shaft_velocity)<0.15f) {\n    if (!settling) stableSince=now;\n    settling=true;\n    if (now-stableSince>=150) reportFloor(target);\n    return;\n  }\n  settling=false;\n  if (fabsf(progressAngle-target*FLOOR_RAD)-error>0.02f) {\n    lastProgress=now;\n    progressAngle=positionRad;\n  } else if (now-lastProgress>=2500) {\n    haltSimulation();\n    automatic=false;\n    logEvent(\"BLDC: brak postepu do celu\");\n  }\n}\nvoid showStatus() {\n  Serial.printf(\"BLDC=%u obroty=%.3f\\n\",motorReady,positionRad/6.2831853f);\n  Serial.printf(\"Drzwi: %s\\n\",doorStateName(phase));\n  Serial.printf(\"Wyjscia rygli gotowe: %u\\n\",driveLocked());\n  Serial.printf(\"Bariera 8 cm=%s 80 cm=%s\\n\",\n    !sensorKnown ? \"brak danych\" : (beamMask&1 ? \"wolna\" : \"przerwana\"),\n    !sensorKnown ? \"brak danych\" : (beamMask&2 ? \"wolna\" : \"przerwana\"));\n  const char* states[] = {\"POSTOJ\",\"CZEKAM NA DRZWI\",\"GORA\",\"DOL\",\"BLOKADA\"};\n  Serial.printf(\"%s auto=%u CAN=%u STOP_OK=%u STOP=%u DRZWI_OK=%u MASKA=%02X PIETRO=%u CEL=%u KOLEJKA=%02X TX_ERR=%lu RX_ERR=%lu\\n\",\n    states[motion], automatic, connected, stopKnown, stopped, doorKnown, doors,\n    floorNow, target, queue, (unsigned long)txErrors, (unsigned long)rxErrors);\n  for (int i=0; i<2; ++i) {\n    Serial.printf(\"HX %c: \", i ? 'P' : 'L');\n    if (!hxHealthy[i]) Serial.println(\"brak swiezych danych\");\n    else if (!force[i].tared) Serial.printf(\"%.1f ADC\\n\", force[i].filtered);\n    else {\n      float delta = force[i].filtered-force[i].zero;\n      if (countsPerNewton[i]!=0) Serial.printf(\"%.2f N\\n\", delta/countsPerNewton[i]);\n      else Serial.printf(\"%.1f ADC po tarowaniu\\n\", delta);\n    }\n  }\n}\n\nvoid serialTest() {\n  if (!Serial.available()) return;\n  char command = Serial.read();\n  if (command=='u' || command=='d') {\n    if (!moving()) startTrip(command=='u');\n  } else if (command=='s') {\n    automatic = false;\n    haltSimulation();\n  } else if (command=='a') {\n    automatic = canSelect() && !doorFault() && !automatic;\n    if (!automatic) haltSimulation();\n    Serial.printf(\"Tryb auto=%u\\n\", automatic);\n  } else if (command=='l' || command=='p') {\n    byte side = command=='l' ? 0 : 1;\n    if (!hxHealthy[side]) Serial.println(\"Tarowanie: brak danych\");\n    else {\n      force[side].zero = force[side].filtered;\n      force[side].tared = true;\n      logEvent(side ? \"Wytarowano HX prawy\" : \"Wytarowano HX lewy\");\n    }\n  } else if (command=='j') {\n    for (byte i=0; i<eventCount; ++i) {\n      const auto& event = events[(eventIndex+16-eventCount+i)%16];\n      Serial.printf(\"%lu ms  %s\\n\", (unsigned long)event.time, event.message);\n    }\n  } else if (command=='?') showStatus();\n  else if (command=='e' || command=='r') tx(0x203, command=='e');\n}\n\n\nvoid setup() {\n\n\n  pinMode(LOCK_L,OUTPUT);\n  pinMode(LOCK_R,OUTPUT);\n  powerLocks(false);\n  Serial.begin(115200);\n  SimpleFOCDebug::enable(&Serial);\nlift.useMonitoring(Serial);\n  initLift();\n  Serial.println(motorReady ? \"GM2804 OK, parter\" : \"Blad inicjalizacji BLDC / AS5600\");\n  SPI.begin(18,16,17,15);\n  initBus();\n}\n\nvoid loop() {\n  readPosition();\n  bool online=serviceBus();\n  supervise();\n  serviceDoor();\n  if (online) receiveCAN();\n  supervise();\n  serviceDoor();\n  serialTest();\n  if (!online) return;\n  serviceSimulation();\n  if (millis()-lastTx>=HB_MS) {\n    lastTx=millis();\n    byte status[]={floorNow,byte(motion==UP ? 1 : motion==DOWN ? 2 : 0),\n                   byte(phase),queue,byte(!canSelect() || doorFault()),target,byte(!atLanding())};\n    sendFrame(0x301,7,status);\n  }\n}\n\n\n\n\n\n\n\n"
+      },
+      "main": "sketch.ino"
+    }
+  }
+}
