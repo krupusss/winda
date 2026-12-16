@@ -1,0 +1,770 @@
+{
+  "version": 1,
+  "name": "Winda S3",
+  "parts": [
+    {
+      "id": "esp32s31",
+      "type": "esp32s3",
+      "props": {},
+      "x": 0,
+      "y": 0,
+      "rot": 0,
+      "label": "Winda S3"
+    },
+    {
+      "id": "lcd2004i2c1",
+      "type": "lcd2004i2c",
+      "props": {},
+      "x": 310,
+      "y": -120,
+      "rot": 0,
+      "label": "Pietro i stan drzwi"
+    },
+    {
+      "id": "btn1",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 300,
+      "y": 290,
+      "rot": 90,
+      "label": "Pietro 0"
+    },
+    {
+      "id": "btn2",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 430,
+      "y": 290,
+      "rot": 90,
+      "label": "Pietro 1"
+    },
+    {
+      "id": "btn3",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 560,
+      "y": 290,
+      "rot": 90,
+      "label": "Pietro 2"
+    },
+    {
+      "id": "btn4",
+      "type": "pushbutton",
+      "props": {
+        "bounce": "typical"
+      },
+      "x": 690,
+      "y": 290,
+      "rot": 90,
+      "label": "Pietro 3"
+    },
+    {
+      "id": "btn5",
+      "type": "pushbutton",
+      "props": {},
+      "x": -300,
+      "y": 420,
+      "rot": 90,
+      "label": "WZNOW"
+    },
+    {
+      "id": "estop1",
+      "type": "estop",
+      "props": {},
+      "x": -580,
+      "y": 420,
+      "rot": 180,
+      "label": "STOP NC"
+    },
+    {
+      "id": "slideswitch1",
+      "type": "slideswitch",
+      "props": {},
+      "x": -420,
+      "y": 0,
+      "rot": 0,
+      "label": "K1 drzwi"
+    },
+    {
+      "id": "slideswitch2",
+      "type": "slideswitch",
+      "props": {},
+      "x": -240,
+      "y": 0,
+      "rot": 0,
+      "label": "K2 drzwi"
+    },
+    {
+      "id": "servo1",
+      "type": "servo",
+      "props": {},
+      "x": -480,
+      "y": -200,
+      "rot": 0,
+      "label": "Drzwi 0-90"
+    },
+    {
+      "id": "stepper28byj1",
+      "type": "stepper28byj",
+      "props": {},
+      "x": 290,
+      "y": 540,
+      "rot": 0,
+      "label": "Naped kabiny"
+    },
+    {
+      "id": "hcsr04p1",
+      "type": "hcsr04p",
+      "props": {},
+      "x": -840,
+      "y": -20,
+      "rot": 0,
+      "label": "Przejscie 20 cm"
+    },
+    {
+      "id": "buzzer1",
+      "type": "buzzer",
+      "props": {},
+      "x": -800,
+      "y": 380,
+      "rot": 0,
+      "label": "Dzwonek"
+    }
+  ],
+  "wires": [
+    {
+      "id": "w1",
+      "from": "esp32s31:4",
+      "to": "lcd2004i2c1:SCL",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": -20,
+          "y": 100
+        },
+        {
+          "x": -20,
+          "y": -160
+        },
+        {
+          "x": 570,
+          "y": -160
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "from": "esp32s31:5",
+      "to": "lcd2004i2c1:SDA",
+      "color": "#9766e0",
+      "bends": [
+        {
+          "x": -40,
+          "y": 120
+        },
+        {
+          "x": -40,
+          "y": -180
+        },
+        {
+          "x": 550,
+          "y": -180
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "from": "esp32s31:5V",
+      "to": "lcd2004i2c1:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -80,
+          "y": 440
+        },
+        {
+          "x": -80,
+          "y": -200
+        },
+        {
+          "x": 530,
+          "y": -200
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "from": "esp32s31:Gb",
+      "to": "lcd2004i2c1:GND",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": 240,
+          "y": 40
+        },
+        {
+          "x": 240,
+          "y": -140
+        },
+        {
+          "x": 510,
+          "y": -140
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "from": "esp32s31:41",
+      "to": "btn1:1b",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 340,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "from": "esp32s31:Gc",
+      "to": "btn1:2a",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": 400,
+          "y": 440
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "from": "esp32s31:40",
+      "to": "btn2:1b",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 470,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "from": "btn1:2a",
+      "to": "btn2:2a",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": 400,
+          "y": 440
+        },
+        {
+          "x": 530,
+          "y": 440
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "from": "esp32s31:39",
+      "to": "btn3:1b",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 600,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "from": "btn2:2a",
+      "to": "btn3:2a",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": 530,
+          "y": 440
+        },
+        {
+          "x": 660,
+          "y": 440
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "from": "esp32s31:38",
+      "to": "btn4:1b",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": 730,
+          "y": 220
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "from": "btn3:2a",
+      "to": "btn4:2a",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": 660,
+          "y": 440
+        },
+        {
+          "x": 790,
+          "y": 440
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "from": "esp32s31:9",
+      "to": "btn5:1b",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": -260,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "from": "esp32s31:G",
+      "to": "btn5:2a",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -100,
+          "y": 460
+        },
+        {
+          "x": -100,
+          "y": 560
+        },
+        {
+          "x": -200,
+          "y": 560
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "from": "esp32s31:10",
+      "to": "estop1:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -500,
+          "y": 340
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "from": "btn5:2a",
+      "to": "estop1:2",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -200,
+          "y": 560
+        },
+        {
+          "x": -620,
+          "y": 560
+        },
+        {
+          "x": -620,
+          "y": 380
+        },
+        {
+          "x": -540,
+          "y": 380
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "from": "esp32s31:6",
+      "to": "slideswitch1:2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -380,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "from": "esp32s31:G",
+      "to": "slideswitch1:1",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -100,
+          "y": 460
+        },
+        {
+          "x": -100,
+          "y": 100
+        },
+        {
+          "x": -400,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "from": "esp32s31:7",
+      "to": "slideswitch2:2",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -200,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "from": "esp32s31:G",
+      "to": "slideswitch2:1",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -100,
+          "y": 460
+        },
+        {
+          "x": -100,
+          "y": 100
+        },
+        {
+          "x": -220,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "from": "esp32s31:8",
+      "to": "servo1:PWM",
+      "color": "#9766e0",
+      "bends": [
+        {
+          "x": -520,
+          "y": 260
+        },
+        {
+          "x": -520,
+          "y": -140
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "from": "esp32s31:5V",
+      "to": "servo1:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -80,
+          "y": 440
+        },
+        {
+          "x": -80,
+          "y": -60
+        },
+        {
+          "x": -540,
+          "y": -60
+        },
+        {
+          "x": -540,
+          "y": -120
+        }
+      ]
+    },
+    {
+      "id": "w23",
+      "from": "esp32s31:G",
+      "to": "servo1:GND",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -100,
+          "y": 460
+        },
+        {
+          "x": -100,
+          "y": -40
+        },
+        {
+          "x": -560,
+          "y": -40
+        },
+        {
+          "x": -560,
+          "y": -100
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "from": "esp32s31:11",
+      "to": "stepper28byj1:IN1",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": -180,
+          "y": 360
+        },
+        {
+          "x": -180,
+          "y": 780
+        },
+        {
+          "x": 430,
+          "y": 780
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "from": "esp32s31:12",
+      "to": "stepper28byj1:IN2",
+      "color": "#1f9d55",
+      "bends": [
+        {
+          "x": -160,
+          "y": 380
+        },
+        {
+          "x": -160,
+          "y": 800
+        },
+        {
+          "x": 450,
+          "y": 800
+        }
+      ]
+    },
+    {
+      "id": "w26",
+      "from": "esp32s31:13",
+      "to": "stepper28byj1:IN3",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -140,
+          "y": 400
+        },
+        {
+          "x": -140,
+          "y": 820
+        },
+        {
+          "x": 470,
+          "y": 820
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "from": "esp32s31:14",
+      "to": "stepper28byj1:IN4",
+      "color": "#9766e0",
+      "bends": [
+        {
+          "x": -120,
+          "y": 420
+        },
+        {
+          "x": -120,
+          "y": 840
+        },
+        {
+          "x": 490,
+          "y": 840
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "from": "esp32s31:5V",
+      "to": "stepper28byj1:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -80,
+          "y": 440
+        },
+        {
+          "x": -80,
+          "y": 860
+        },
+        {
+          "x": 510,
+          "y": 860
+        }
+      ]
+    },
+    {
+      "id": "w29",
+      "from": "esp32s31:G",
+      "to": "stepper28byj1:GND",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -60,
+          "y": 460
+        },
+        {
+          "x": -60,
+          "y": 880
+        },
+        {
+          "x": 530,
+          "y": 880
+        }
+      ]
+    },
+    {
+      "id": "w30",
+      "from": "esp32s31:15",
+      "to": "hcsr04p1:TRIG",
+      "color": "#20b2c6",
+      "bends": [
+        {
+          "x": -760,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "id": "w31",
+      "from": "esp32s31:16",
+      "to": "hcsr04p1:ECHO",
+      "color": "#9766e0",
+      "bends": [
+        {
+          "x": -740,
+          "y": 200
+        }
+      ]
+    },
+    {
+      "id": "w32",
+      "from": "esp32s31:3V3b",
+      "to": "hcsr04p1:VCC",
+      "color": "#e14b4b",
+      "bends": [
+        {
+          "x": -60,
+          "y": 60
+        },
+        {
+          "x": -60,
+          "y": -240
+        },
+        {
+          "x": -900,
+          "y": -240
+        },
+        {
+          "x": -900,
+          "y": 220
+        },
+        {
+          "x": -780,
+          "y": 220
+        }
+      ]
+    },
+    {
+      "id": "w33",
+      "from": "esp32s31:G",
+      "to": "hcsr04p1:GND",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -100,
+          "y": 460
+        },
+        {
+          "x": -100,
+          "y": 240
+        },
+        {
+          "x": -720,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "id": "w34",
+      "from": "esp32s31:17",
+      "to": "buzzer1:1",
+      "color": "#e8a33d",
+      "bends": [
+        {
+          "x": -680,
+          "y": 220
+        },
+        {
+          "x": -680,
+          "y": 320
+        },
+        {
+          "x": -840,
+          "y": 320
+        },
+        {
+          "x": -840,
+          "y": 500
+        },
+        {
+          "x": -780,
+          "y": 500
+        }
+      ]
+    },
+    {
+      "id": "w35",
+      "from": "btn5:2a",
+      "to": "buzzer1:2",
+      "color": "#616979",
+      "bends": [
+        {
+          "x": -200,
+          "y": 560
+        },
+        {
+          "x": -760,
+          "y": 560
+        }
+      ]
+    }
+  ],
+  "projects": {
+    "esp32s31": {
+      "files": {
+        "sketch.ino": "\n#include <Arduino.h>\n#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n#include <ESP32Servo.h>\n\nconstexpr int PIETRA[] = {41, 40, 39, 38}; \nconstexpr int SDA_LCD = 5, SCL_LCD = 4;\nconstexpr int K1 = 6, K2 = 7, SERWO = 8, WZNOW = 9, STOP_NC = 10;\nconstexpr int CEWKI[] = {11, 12, 13, 14};     // ULN2003 IN1..IN4\nconstexpr int TRIG = 15, ECHO = 16, BUZER = 17;\n\nconstexpr int KROKI = 4096;                \nconstexpr uint32_t KROK_US = 1500;         \nconstexpr uint32_t DRZWI_MS = 15;          \nconstexpr uint32_t POSTOJ_MS = 5000;\nconstexpr int PROG_CM = 20;\nLiquidCrystal_I2C lcd(0x27, 20, 4);\nServo drzwi;\n\nenum Stan { POSTOJ, JAZDA, OTWIERANIE, OTWARTE, ZAMYKANIE };\nStan stan = POSTOJ;\nbool awaria = false, zamkniete = false;\nbool kolejka[4] = {};\nint pietro = 0, kierunek = 1, krokiOdPietra = 0, kat = 0;\nuint32_t ostatniKrok, ruchDrzwi, otwarto, brakStyku, stopCzas, dzwonek;\nbool dzwoni = false;\n\n\nstruct Przycisk {\n  bool ostatni = false, stabilny = false;\n  uint32_t zmiana = 0;\n  bool nacisniety(int pin, uint32_t teraz) {\n    bool stanPinu = digitalRead(pin) == LOW;\n    if (stanPinu != ostatni) {\n      ostatni = stanPinu;\n      zmiana = teraz;\n    }\n    if (ostatni == stabilny || teraz - zmiana < 25) return false;\n    stabilny = ostatni;\n    return stabilny;\n  }\n};\nPrzycisk wybor[4], wznow;\n\n\nvolatile uint32_t poczatekEcha, szerokoscEcha;\nvolatile bool echoTrwa = false;\nint odleglosc = -1;                        \nbool impuls = false;\n\nvoid IRAM_ATTR zboczeEcha() {\n  uint32_t t = micros();\n  if (digitalRead(ECHO)) {\n    poczatekEcha = t;\n    echoTrwa = true;\n  } else if (echoTrwa) {\n    szerokoscEcha = t - poczatekEcha;\n    echoTrwa = false;\n  }\n}\n\nvoid zmierz(uint32_t teraz) {\n  static uint32_t startMs, startUs;\n  static bool czekam = false;\n  if (impuls) {\n    if (micros() - startUs >= 12) {\n      digitalWrite(TRIG, LOW);\n      impuls = false;\n    }\n  } else if (czekam) {\n    uint32_t us = szerokoscEcha;\n    if (us || teraz - startMs >= 35) {\n      odleglosc = (us >= 100 && us <= 24000) ? int((us + 29) / 58) : -1;\n      czekam = false;\n    }\n  } else if (teraz - startMs >= 65) {\n    startMs = teraz;\n    echoTrwa = false;\n    szerokoscEcha = 0;\n    czekam = impuls = true;\n    digitalWrite(TRIG, HIGH);\n    startUs = micros();\n  }\n}\n\n\n\nvoid ustawFaze(int faza) {\n  const byte maska[] = {1, 3, 2, 6, 4, 12, 8, 9};\n  for (int i = 0; i < 4; i++) digitalWrite(CEWKI[i], (maska[faza] >> i) & 1);\n}\n\nbool cosPrzedNami(int znak) {\n  for (int i = pietro + znak; i >= 0 && i < 4; i += znak)\n    if (kolejka[i]) return true;\n  return false;\n}\n\nvoid otwieraj(uint32_t teraz) {\n  stan = OTWIERANIE;\n  ruchDrzwi = teraz;\n}\n\nvoid jedz(uint32_t teraz) {\n  static int faza = 0;\n  if (micros() - ostatniKrok < KROK_US) return;\n \n  if (!zamkniete || digitalRead(K1) || digitalRead(K2) || digitalRead(STOP_NC)) {\n    awaria = true;\n    return;\n  }\n  faza = (faza + kierunek + 8) % 8;\n  ustawFaze(faza);\n  ostatniKrok = micros();\n  if (++krokiOdPietra < KROKI) return;\n  krokiOdPietra = 0;\n  pietro += kierunek;\n  if (kolejka[pietro]) {\n    kolejka[pietro] = false;\n    digitalWrite(BUZER, HIGH);\n    dzwoni = true;\n    dzwonek = teraz;\n    otwieraj(teraz);\n  }\n}\n\nvoid steruj(uint32_t teraz) {\n  \n  if (stan != JAZDA && kolejka[pietro]) {\n    kolejka[pietro] = false;\n    if (stan == OTWARTE) otwarto = teraz;\n    else if (stan != OTWIERANIE) otwieraj(teraz);\n  }\n\n  switch (stan) {\n    case POSTOJ:\n      if (!zamkniete || kat != 0) break;\n      if (!cosPrzedNami(kierunek)) {\n        if (!cosPrzedNami(-kierunek)) break;\n        kierunek = -kierunek;\n      }\n      stan = JAZDA;\n      ostatniKrok = micros();\n      break;\n    case JAZDA:\n      jedz(teraz);\n      break;\n    case OTWIERANIE:\n      if (teraz - ruchDrzwi < DRZWI_MS) break;\n      ruchDrzwi = teraz;\n      if (kat < 90) drzwi.write(++kat);\n      if (kat == 90) {\n        stan = OTWARTE;\n        otwarto = teraz;\n      }\n      break;\n    case OTWARTE:\n      if (teraz - otwarto >= POSTOJ_MS && odleglosc > PROG_CM) {\n        stan = ZAMYKANIE;\n        ruchDrzwi = teraz;\n      }\n      break;\n    case ZAMYKANIE:\n      if (odleglosc <= PROG_CM) {          \n        otwieraj(teraz);\n      } else if (teraz - ruchDrzwi >= DRZWI_MS) {\n        ruchDrzwi = teraz;\n        drzwi.write(--kat);\n        if (kat == 0) {\n          stan = POSTOJ;\n          brakStyku = teraz;               \n          zamkniete = false;\n        }\n      }\n      break;\n  }\n}\n\n\nvoid ekran(uint32_t teraz) {\n  static char poprzedni[4][20] = {};\n  static uint32_t odswiezono;\n  static int indeks = 0;\n  if (teraz - odswiezono < 5 || impuls) return;\n  odswiezono = teraz;\n  const char* opis[] = {\"Zamkniete\", \"Jazda\", \"Otwieranie\", \"Otwarte\", \"Zamykanie\"};\n  const char* ruch = awaria ? \"STOP\" : stan != JAZDA ? \"Postoj\" :\n                     kierunek > 0 ? \"Gora\" : \"Dol\";\n  char w[4][21];\n  snprintf(w[0], 21, \"Pietro %d   %-9s\", pietro, ruch);\n  snprintf(w[1], 21, \"K1:%d K2:%d  Kat:%3d\", !digitalRead(K1), !digitalRead(K2), kat);\n  const char* info = opis[stan];\n  if (awaria) info = digitalRead(STOP_NC) ? \"Zwolnij STOP\" :\n      (stan == JAZDA && !zamkniete ? \"Sprawdz K1 i K2\" : \"Nacisnij WZNOW\");\n  else if (stan == POSTOJ && !zamkniete) info = \"Czekam na K1 i K2\";\n  else if (stan == OTWARTE || stan == OTWIERANIE) {\n    if (odleglosc < 0) info = \"Brak echa HC-SR04P\";\n    else if (odleglosc <= PROG_CM) info = \"Przeszkoda\";\n  }\n  snprintf(w[2], 21, \"%s\", info);\n  snprintf(w[3], 21, \"Zgloszenia: %c %c %c %c\", kolejka[0]?'0':'-', kolejka[1]?'1':'-',\n           kolejka[2]?'2':'-', kolejka[3]?'3':'-');\n  for (int i = 0; i < 80; i++) {\n    int r = indeks / 20, k = indeks % 20;\n    indeks = (indeks + 1) % 80;\n    char znak = k < int(strlen(w[r])) ? w[r][k] : ' ';\n    if (poprzedni[r][k] == znak) continue;\n    lcd.setCursor(k, r);\n    lcd.write(znak);\n    poprzedni[r][k] = znak;\n    break;\n  }\n}\n\nvoid setup() {\n  for (int pin : PIETRA) pinMode(pin, INPUT_PULLUP);\n  for (int pin : CEWKI) pinMode(pin, OUTPUT);\n  pinMode(K1, INPUT_PULLUP);\n  pinMode(K2, INPUT_PULLUP);\n  pinMode(STOP_NC, INPUT_PULLUP);\n  pinMode(WZNOW, INPUT_PULLUP);\n  pinMode(BUZER, OUTPUT);\n  digitalWrite(BUZER, LOW);\n  pinMode(TRIG, OUTPUT);\n  digitalWrite(TRIG, LOW);\n  pinMode(ECHO, INPUT);\n  attachInterrupt(digitalPinToInterrupt(ECHO), zboczeEcha, CHANGE);\n  ustawFaze(0);\n  drzwi.attach(SERWO, 544, 2400);\n  drzwi.write(0);\n  Wire.begin(SDA_LCD, SCL_LCD);\n  lcd.init();\n  lcd.backlight();\n  brakStyku = millis();\n}\n\nvoid loop() {\n  uint32_t teraz = millis();\n  bool stop = digitalRead(STOP_NC) == HIGH;\n  if (stop) stopCzas = teraz;\n  if (digitalRead(K1) || digitalRead(K2)) brakStyku = teraz;\n  \n  zamkniete = teraz - brakStyku >= 50;\n  if (stop || (stan == JAZDA && !zamkniete)) awaria = true;\n\n  for (int i = 0; i < 4; i++)\n    if (wybor[i].nacisniety(PIETRA[i], teraz)) kolejka[i] = true;\n  bool reset = wznow.nacisniety(WZNOW, teraz);\n  if (awaria && reset && !stop && teraz - stopCzas >= 50 &&\n      (stan != JAZDA || zamkniete)) {\n    awaria = false;\n    ostatniKrok = micros();\n    if (stan == ZAMYKANIE || stan == OTWARTE) otwieraj(teraz);\n  }\n\n  zmierz(teraz);\n  if (!awaria) steruj(teraz);\n  if (dzwoni && (awaria || teraz - dzwonek >= 250)) {\n    digitalWrite(BUZER, LOW);\n    dzwoni = false;\n  }\n  ekran(teraz);\n}\n"
+      },
+      "main": "sketch.ino"
+    }
+  }
+}
